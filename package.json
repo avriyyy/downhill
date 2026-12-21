@@ -1,0 +1,25 @@
+{
+  "name": "downhill",
+  "version": "1.0.0",
+  "description": "Downhill Nusantara – game balap MTB 3D",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite --host 0.0.0.0 --port 5176",
+    "build": "vite build --base=./",
+    "offline": "node tools/offline.mjs",
+    "test:touch": "node tools/smoke.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}

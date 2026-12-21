@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1,maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#081c29" />
+    <title>Downhill Nusantara</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" as="image" href="./downhill.webp" />
+  </head>
+  <body>
+    <div id="home">
+      <div class="cover"></div>
+      <header>
+        <button id="profile" aria-label="Profil pembalap">
+          <span class="badge" data-icon="helmet"></span>
+          <span class="profiletext"
+            ><span class="ridername"><span id="name">Rider 01</span><i class="flag"></i></span>
+            <span class="level"
+              ><b id="lvl">LV. 1</b><span class="progress"><i id="xp"></i></span></span
+          ></span>
+        </button>
+        <div class="tools">
+          <button class="square" id="sound" data-icon="sound" aria-label="Suara" title="Suara"></button>
+          <button
+            class="square"
+            id="full"
+            data-icon="full"
+            aria-label="Layar penuh"
+            title="Layar penuh"
+          ></button>
+          <button
+            class="square"
+            id="settings"
+            data-icon="settings"
+            aria-label="Pengaturan"
+            title="Pengaturan"
+          ></button>
+        </div>
+      </header>
+      <main>
+        <h1 aria-label="Downhill Nusantara">
+          <span id="brand">DOWNHILL</span>
+          <span class="script"
+            >Nusantara<svg viewBox="0 0 500 45" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                fill="#ff4822"
+                d="M6 31 Q98 9 266 7 L249 5 357 5 343 2 481 7 463 9 498 13 426 13 456 15 363 18 390 19 Q210 18 71 40 L114 29 39 40 60 33 2 43 30 32Z"
+              />
+              <path fill="#ff4822" d="M182 32 Q250 17 404 22 L313 25 334 26Z" /></svg
+          ></span>
+        </h1>
+        <nav>
+          <button class="menu primary" id="play">
+            <i data-icon="race"></i><span>Mulai Balap</span><i data-icon="next"></i>
+          </button>
+          <button class="menu" id="tracks"><i data-icon="map"></i><span>Pilih Lintasan</span></button>
+          <button class="menu" id="garage"><i data-icon="bike"></i><span>Garasi</span></button>
+        </nav>
+      </main>
+      <footer>
+        <div class="links">
+          <button id="guide"><i data-icon="pad"></i>Panduan</button>
+          <button id="records"><i data-icon="trophy"></i>Rekor</button>
+        </div>
+        <button id="location" aria-label="Ganti lintasan">
+          <i data-icon="pin"></i>
+          <span><strong id="mount"></strong><small id="place"></small></span>
+          <i data-icon="right"></i>
+        </button>
+      </footer>
+    </div>
+    <section id="game" hidden>
+      <div id="viewport"></div>
+      <div id="hud">
+        <div class="hudTop">
+          <div class="rank"><strong id="rank">6</strong><span>/ 6</span></div>
+          <div class="timeline">
+            <div><b id="courseName"></b><span id="distance"></span></div>
+            <div class="progress"><i id="trackProgress"></i></div>
+            <div class="meta"><span id="clock">00:00.00</span><span id="points">0 PTS</span></div>
+          </div>
+          <button id="pause" data-icon="pause" class="square" aria-label="Jeda"></button>
+        </div>
+        <div id="center"></div>
+        <div id="toast"></div>
+        <div class="speed"><strong id="speed">0</strong> KM/J<span id="power"></span></div>
+        <div class="energy">
+          <i data-icon="bolt"></i>
+          <div class="progress"><i id="battery"></i></div>
+          <i data-icon="stone"></i><b id="ammo">0</b>
+        </div>
+        <div id="hint">
+          A D &nbsp; Belok　 W &nbsp; Sprint　 S &nbsp; Rem　 Spasi &nbsp; Lompat　 J &nbsp; Tendang　 K
+          &nbsp; Batu　 L &nbsp; Trik
+        </div>
+        <div id="touch">
+          <div class="steering">
+            <button data-key="left" aria-label="Kiri" data-icon="left"></button>
+            <button data-key="right" aria-label="Kanan" data-icon="right"></button>
+          </div>
+          <div class="pedals">
+            <button data-key="brake">Rem</button>
+            <button data-key="boost">Sprint</button>
+          </div>
+          <div class="actions">
+            <button data-key="stone">Batu</button>
+            <button data-key="kick">Tendang</button>
+            <button data-key="trick">Trik</button>
+            <button data-key="jump">Lompat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="overlay" hidden>
+      <section id="panel" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+        <div class="panelTop">
+          <h2 id="dialogTitle"></h2>
+          <button class="square" data-icon="close" id="close" aria-label="Tutup"></button>
+        </div>
+        <div id="content"></div>
+      </section>
+    </div>
+    <div id="loading" hidden><b>Memuat lintasan</b><span></span></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
